@@ -18,6 +18,18 @@ export type Reflection = {
 
 export const reflections: Reflection[] = [
   {
+    id: 'fa26',
+    tabLabel: 'Fall \'26',
+    tabColor: 'var(--tab-blue)',
+    paragraphs: [
+      'This past fall I worked at TextNow in Waterloo as an AI Software Developer Co-op. My work kept coming back to one question: how do you make AI tools and internal systems easier for people to actually use? Over the term that took me through a desktop app in Rust, an admin panel for people who don’t write code, and a coding harness of my own in Go.',
+      'The first project brought our OpenClaw agent and our internal tools hub together in one cross-platform desktop application, built in Rust. Putting them in a single app made both easier to reach and let them work together, so using them feels like part of the work instead of another place to go.',
+      'The second was an admin panel that opens up data engine configuration to non-engineers. The interface was only part of the job. It meant coordinating changes with four teams, which taught me as much about agreeing on a contract and communicating early as it did about writing code.',
+      'I also built a custom agent coding harness in Go. It manages personal context automatically, shows semantic diffs so a change can be read by what it does rather than line by line, and gathers tasks from across apps into a single inbox. Building the tool I wanted to work in was a great way to learn how coding agents behave and where they need help.',
+      'This was a very different term from my last one at SPS Commerce, where I focused on deployment automation on a platform team. At TextNow I got to build whole tools around AI agents, from the interface down to how they manage context. I’m grateful to everyone at TextNow who helped along the way.',
+    ],
+  },
+  {
     id: 'su26',
     tabLabel: 'Summer \'26',
     tabColor: 'var(--tab-coral)',
