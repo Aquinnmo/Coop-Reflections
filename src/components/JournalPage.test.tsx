@@ -3,9 +3,11 @@ import { expect, test } from 'bun:test'
 import { JournalPage } from './JournalPage'
 import { reflections } from '../data/reflections'
 
+const sps = reflections.find((r) => r.id === 'su26')!
+
 test('renders the Deployment Assistant roadmap before its supporting paragraph', () => {
   const report = renderToStaticMarkup(
-    <JournalPage reflection={reflections[0]} pageNumber={1} />,
+    <JournalPage reflection={sps} pageNumber={1} />,
   )
 
   expect(report).toContain('I had the pleasure of working at SPS Commerce')
@@ -23,14 +25,14 @@ test('renders the Deployment Assistant roadmap before its supporting paragraph',
 
 test('renders the team lunch photo after the active-citizen paragraph', () => {
   const report = renderToStaticMarkup(
-    <JournalPage reflection={reflections[0]} pageNumber={1} />,
+    <JournalPage reflection={sps} pageNumber={1} />,
   )
 
   expect(report).toContain('src="/sps-lunch.jpg"')
   expect(report).toContain(
     'alt="The SPS Commerce team sharing a meal around a restaurant table"',
   )
-  expect(report).toContain('Lunch with the SPS Commerce team')
+  expect(report).toContain('Lunch with the team on the final day')
   expect(report.indexOf('I was also an active citizen at SPS')).toBeLessThan(
     report.indexOf('src="/sps-lunch.jpg"'),
   )
